@@ -1,8 +1,8 @@
-# Controle de temperatura em data centers com aprendizado por reforço
+# Otimização do treinamento de agentes de aprendizado por reforço em processos industriais simulados
 
-Pesquisa premiada no **XI SIINTEC**, na categoria **Tecnologias Digitais e Computação de Alto Desempenho**. O trabalho investiga o treinamento de agentes PPO para controlar a temperatura em um ambiente simulado e compara estratégias de execução sequencial e paralela. É um trabalho de conferência independente do TCC sobre detecção de fraudes.
+Pesquisa premiada no **XI SIINTEC**, na categoria **Tecnologias Digitais e Computação de Alto Desempenho**. Guilherme Peniche Cordeiro, Eduardo Mansur Ferreira Bittencourt Júnior e Michell Thompson Ferreira Santiago compararam estratégias de treinamento de agentes PPO em um ambiente simulado de controle térmico industrial, com execução sequencial, paralelismo e ajuste de hiperparâmetros. É um trabalho de conferência independente do TCC sobre detecção de fraudes.
 
-[Artigo publicado no Journal of Bioengineering, Technologies and Health](https://doi.org/10.34178/jbth.v9i7.657)
+[Anais do XI SIINTEC](https://doity.com.br/anais/senaicimatec/trabalho/471047) · [Artigo publicado no Journal of Bioengineering, Technologies and Health](https://doi.org/10.34178/jbth.v9i7.657)
 
 ## Código e resultados
 
