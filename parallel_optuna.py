@@ -52,6 +52,7 @@ if __name__ == "__main__":
 
     N_RUNS = 5
     NUM_CPU = 4
+    CONFIG = {
         "enable_matrix_calcs": True,
         "enable_high_precision": True
     }
